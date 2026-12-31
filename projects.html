@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Ahmed Yasser</title>
+<meta name="description" content="Eight AI and machine learning projects: RAG systems, agentic platforms, computer vision and production MLOps.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Yasser">
+<meta property="og:title" content="Projects — Ahmed Yasser">
+<meta property="og:description" content="Eight AI and machine learning projects: RAG systems, agentic platforms, computer vision and production MLOps.">
+<meta property="og:url" content="https://ahmedyasser06.github.io/projects.html">
+<meta property="og:image" content="https://ahmedyasser06.github.io/images/me.jpg">
+<meta property="og:image:alt" content="Ahmed Yasser">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="1024x1024" href="images/my-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('ay-theme'); } catch (e) {}
+    if (!t) t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body>
+<div class="page-progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Ahmed Yasser</a>
+
+    <nav class="nav" aria-label="Pages">
+      <a class="nav-item nav-home" href="index.html" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.6 12 3.5l9 7.1"/><path d="M5.5 9.6V20.5h13V9.6"/></svg></a>
+      <a class="nav-item" href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20.4c1.4-3.9 3.9-5.8 7.2-5.8s5.8 1.9 7.2 5.8"/></svg><span>About</span></a>
+      <a class="nav-item is-active" href="projects.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Projects</span></a>
+      <a class="nav-item" href="resume.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4"/><path d="M9.5 12.5h6M9.5 16h6"/></svg><span>Resume</span></a>
+      <a class="nav-item" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="2.4"/><path d="M3.4 6.6 12 13l8.6-6.4"/></svg><span>Contact</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="icon-btn" href="https://github.com/AhmedYasser06" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.55-3.88-1.55-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.27.74-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.08.79 2.17 0 1.57-.01 2.83-.01 3.22 0 .31.21.68.8.56A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg></a>
+      <a class="icon-btn" href="https://linkedin.com/in/ahmed-yasser-ai" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.28 2.38 4.28 5.48v6.26ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg></a>
+      <a class="icon-btn" href="mailto:ahmedyasser692004@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="2.4"/><path d="M3.4 6.6 12 13l8.6-6.4"/></svg></a>
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head" id="top">
+    <div class="wrap">
+      <p class="kicker">Projects</p>
+      <h1>Eight systems, built end to end.</h1>
+      <p class="lead">From retrieval and agentic platforms to computer vision and production MLOps. Each project links to its code.</p>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <ol class="work-list">
+<li class="work-item" id="p-rag">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/Egyptian-Civil-Code-RAG" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/egyptian-civil-code-rag.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="Egyptian Civil Code RAG preview image">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">01</span><span class="work-cat">Legal RAG &middot; Arabic/English</span><span class="work-badge">faithfulness 0.89</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/Egyptian-Civil-Code-RAG" target="_blank" rel="noopener">Egyptian Civil Code RAG</a></h3>
+                        <ul class="points">
+              <li>Faithfulness 0.89 (95% CI 0.81&ndash;0.96) and context precision 0.96 on 30 questions, with a CI gate at &ge; 0.75.</li>
+              <li>Arabic/English RAG over 1,149 Civil Code articles with cited answers: BGE-M3 and Qdrant, exact-article lookup plus dense retrieval, cross-encoder rerank.</li>
+              <li>AWQ 4-bit Qwen3-8B cut GPU memory 63% (7.6 &rarr; 2.9 GiB) with no faithfulness loss; 50 concurrent users, 0 failures.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>BGE-M3</li><li>Qdrant</li><li>RAGAS</li><li>vLLM</li><li>BentoML</li><li>Langfuse</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/Egyptian-Civil-Code-RAG" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-eduflow">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/EduFlowTA" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/eduflowta.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="EduFlowTA - Agentic Educational Content Platform preview image">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">02</span><span class="work-cat">Agentic platform &middot; RAG</span><span class="work-badge">multi-agent</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/EduFlowTA" target="_blank" rel="noopener">EduFlowTA &mdash; Agentic Educational Content Platform</a></h3>
+                        <ul class="points">
+              <li>Agent-based educational platform on LangGraph and LangChain, split into microservices.</li>
+              <li>Content-processing and RAG pipelines on FastAPI, Whisper and PyMuPDF, with embedding-based retrieval.</li>
+              <li>Specialised agents for question generation, summarisation and feedback-driven refinement, kept human-in-the-loop.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>LangChain</li><li>LangGraph</li><li>FastAPI</li><li>Whisper</li><li>PyMuPDF</li><li>Vector databases</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/EduFlowTA" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-aegis">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/AegisOT-AI-team" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/aegisot-ai.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="AegisOT AI - Agentic Incident Response for OT/ICS preview image">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">03</span><span class="work-cat">Agentic AI &middot; ICS/OT</span><span class="work-badge">96 tests</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/AegisOT-AI-team" target="_blank" rel="noopener">AegisOT AI &mdash; Agentic Incident Response for OT/ICS</a></h3>
+                        <ul class="points">
+              <li>AI lead, responsible for the AI layer across the full system: ESP32 telemetry at 5 Hz over MQTT reaches an anomaly model, and a LangGraph team of four specialists votes on the cause.</li>
+              <li>A plain-code supervisor merges the votes, applies a fixed action allowlist, and escalates anything risky to an operator.</li>
+              <li>The LLM only writes the explanation: the rules still answer when it fails.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>LangGraph</li><li>FastAPI</li><li>crewAI</li><li>Anomaly detection</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/AegisOT-AI-team" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-drone">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/Multi-Layer-Anti-Drone-Defense-System" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/anti-drone.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="Multi-Layer Anti-Drone Defense System preview image">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">04</span><span class="work-cat">Flagship &middot; Counter-UAS</span><span class="work-badge">5th of 320</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/Multi-Layer-Anti-Drone-Defense-System" target="_blank" rel="noopener">Multi-Layer Anti-Drone Defense System</a></h3>
+                        <ul class="points">
+              <li>Ranked 5th of 320 teams at ITC Egypt ADC 2026, after an initial shortlist of 45.</li>
+              <li>Responsible for the AI and computer vision part: dual YOLOv8 detection across RGB and thermal feeds, fused with calibrated similarity-transform alignment.</li>
+              <li>NMSE-based threat prioritisation and PID visual servoing, with an optional online Q-learning tuner.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>YOLOv8</li><li>Deep SORT</li><li>PID control</li><li>Q-learning</li><li>Arduino</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/Multi-Layer-Anti-Drone-Defense-System" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-gar">
+          <figure class="work-figure">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/Group-Activity-Recognition" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/group-activity-recognition.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="Group Activity Recognition preview image">
+          </a>
+          <figcaption class="work-source">Reproduction of <a href="https://arxiv.org/pdf/1607.02643" target="_blank" rel="noopener">A Hierarchical Deep Temporal Model for Group Activity Recognition</a>, CVPR 2016.</figcaption>
+        </figure>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">05</span><span class="work-cat">CVPR 2016 reproduction</span><span class="work-badge">93% accuracy</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/Group-Activity-Recognition" target="_blank" rel="noopener">Group Activity Recognition</a></h3>
+                        <ul class="points">
+              <li>93% accuracy from a two-stage LSTM that captures multi-person temporal dynamics.</li>
+              <li>Reproduced the Hierarchical Temporal Deep Model from the CVPR 2016 paper in PyTorch.</li>
+              <li>Ablation studies against 8 baseline models.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>PyTorch</li><li>Two-stage LSTM</li><li>Ablation studies</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/Group-Activity-Recognition" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-relational">
+          <figure class="work-figure">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/Relational-Group-Activity-Recognition" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/relational-gar.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="Relational Group Activity Recognition preview image">
+          </a>
+          <figcaption class="work-source">Reproduction of <a href="https://openaccess.thecvf.com/content_ECCV_2018/papers/Mostafa_Ibrahim_Hierarchical_Relational_Networks_ECCV_2018_paper.pdf" target="_blank" rel="noopener">Hierarchical Relational Networks for Group Activity Recognition and Retrieval</a>, ECCV 2018.</figcaption>
+        </figure>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">06</span><span class="work-cat">ECCV 2018 reproduction</span><span class="work-badge">92% accuracy</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/Relational-Group-Activity-Recognition" target="_blank" rel="noopener">Relational Group Activity Recognition</a></h3>
+                        <ul class="points">
+              <li>92.00% test accuracy on 4,830 frames from 55 videos.</li>
+              <li>Graph relational layer models inter-person relations and hierarchical temporal dynamics: 91.55% on its own.</li>
+              <li>A GAT attention layer plus test-time augmentation took it to 92.00%.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>PyTorch</li><li>GAT</li><li>GNN</li><li>Test-time augmentation</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/Relational-Group-Activity-Recognition" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-urban">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/urban-scene-segmentation" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/urban-segmentation.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="Urban Scene Segmentation preview image">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">07</span><span class="work-cat">Segmentation &middot; CamVid</span><span class="work-badge">mIoU 0.59</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/urban-scene-segmentation" target="_blank" rel="noopener">Urban Scene Segmentation</a></h3>
+                        <ul class="points">
+              <li>Mean IoU 0.34 &rarr; 0.59 across 12 CamVid classes.</li>
+              <li>Three baselines in order: U-Net, improved U-Net, then DeepLabV3+ with ASPP.</li>
+              <li>Dice + CrossEntropy loss and mixed-precision training.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>U-Net</li><li>DeepLabV3+</li><li>ASPP</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/urban-scene-segmentation" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+<li class="work-item" id="p-fraud">
+          <a class="work-thumb" href="https://github.com/AhmedYasser06/MLOps-Fraud-Detection" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/mlops-fraud-detection.jpg" alt="" width="480" height="270" loading="lazy" data-skel data-fallback="Credit Card Fraud Detection - End-to-End MLOps System preview image">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-num">08</span><span class="work-cat">MLOps &middot; Fraud detection</span><span class="work-badge">86% F1</span></div>
+            <h3><a href="https://github.com/AhmedYasser06/MLOps-Fraud-Detection" target="_blank" rel="noopener">Credit Card Fraud Detection &mdash; End-to-End MLOps System</a></h3>
+                        <ul class="points">
+              <li>86% F1 and 85% PR-AUC on 284,807 transactions with severe class imbalance.</li>
+              <li>Ensemble learning, focal loss and threshold optimisation behind a production inference path.</li>
+              <li>MLflow, DVC and CI/CD for tracking, data and model versioning, and a controlled Staging-to-Production release.</li>
+            </ul>
+            <div class="work-foot">
+              <ul class="chips"><li>MLflow</li><li>DVC</li><li>CI/CD</li><li>Focal loss</li><li>FastAPI</li></ul>
+              <a class="work-link" href="https://github.com/AhmedYasser06/MLOps-Fraud-Detection" target="_blank" rel="noopener">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 16.5 16.5 7.5"/><path d="M9.5 7.5h7v7"/></svg></a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>&copy; 2026 Ahmed Yasser</span>
+    <span>Cairo, Egypt</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
